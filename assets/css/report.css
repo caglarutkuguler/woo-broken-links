@@ -1,0 +1,176 @@
+.megv-bl-open[hidden] {
+	display: none;
+}
+
+button.megv-bl-open {
+	font: inherit;
+	font-size: 0.875rem;
+	line-height: 1.4;
+	min-height: 44px;
+	padding: 0.5em 1em;
+	color: inherit;
+	background: transparent;
+	border: 1px solid currentColor;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+button.megv-bl-open:hover,
+button.megv-bl-open:focus-visible {
+	color: inherit;
+	background: transparent;
+	text-decoration: underline;
+}
+
+button.megv-bl-open.megv-bl-link {
+	border: 0;
+	text-decoration: underline;
+}
+
+button.megv-bl-open.megv-bl-small {
+	font-size: 0.8125rem;
+}
+
+.megv-bl-product {
+	margin: 1em 0;
+	clear: both;
+}
+
+.megv-bl-downloads {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin: 0 0 1.5em;
+}
+
+.megv-bl-downloads button.megv-bl-open {
+	max-width: 100%;
+	white-space: normal;
+	overflow-wrap: anywhere;
+}
+
+.megv-bl-notfound,
+.megv-bl-footer {
+	text-align: center;
+	padding: 1em;
+}
+
+.megv-bl-dialog {
+	box-sizing: border-box;
+	width: min(32rem, calc(100vw - 1.5rem));
+	max-height: calc(100vh - 1.5rem);
+	max-height: calc(100dvh - 1.5rem);
+	overflow: auto;
+	padding: 1.25rem;
+	border: 1px solid #767676;
+	border-radius: 8px;
+	color: #1e1e1e;
+	background: #fff;
+	text-align: left;
+	font-size: 1rem;
+}
+
+.megv-bl-dialog::backdrop {
+	background: rgba(0, 0, 0, 0.55);
+}
+
+.megv-bl-dialog * {
+	box-sizing: border-box;
+}
+
+.megv-bl-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+}
+
+.megv-bl-dialog .megv-bl-head h2 {
+	margin: 0;
+	padding: 0;
+	font-size: 1.25rem;
+	color: inherit;
+}
+
+.megv-bl-dialog button.megv-bl-close {
+	flex: 0 0 44px;
+	width: 44px;
+	height: 44px;
+	padding: 0;
+	font-size: 1.5rem;
+	line-height: 1;
+	color: inherit;
+	background: transparent;
+	border: 0;
+	cursor: pointer;
+}
+
+.megv-bl-dialog p {
+	margin: 0.75rem 0 0;
+}
+
+.megv-bl-dialog label {
+	display: block;
+	margin: 0 0 0.25rem;
+}
+
+.megv-bl-dialog select,
+.megv-bl-dialog textarea,
+.megv-bl-dialog input[type="email"] {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	min-height: 44px;
+	margin: 0;
+	padding: 0.5rem;
+	font: inherit;
+	font-size: 1rem;
+	color: #1e1e1e;
+	background-color: #fff;
+	border: 1px solid #767676;
+	border-radius: 4px;
+}
+
+.megv-bl-dialog [aria-invalid="true"] {
+	border-color: #b32d2e;
+}
+
+.megv-bl-dialog .megv-bl-consent label {
+	display: flex;
+	gap: 0.5rem;
+	align-items: flex-start;
+	min-height: 44px;
+	cursor: pointer;
+}
+
+.megv-bl-consent input {
+	flex: 0 0 auto;
+	width: 1.25rem;
+	height: 1.25rem;
+	margin: 0.1rem 0 0;
+}
+
+.megv-bl-dialog .megv-bl-trap {
+	position: absolute;
+	left: -10000px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.megv-bl-status:empty {
+	display: none;
+}
+
+.megv-bl-status.is-error {
+	color: #b32d2e;
+}
+
+.megv-bl-dialog .megv-bl-send {
+	min-height: 44px;
+}
+
+.megv-bl-dialog .megv-bl-send[hidden],
+.megv-bl-fields[hidden] {
+	display: none;
+}

@@ -1,0 +1,894 @@
+# Copyright (C) 2026 MEG Venture
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MEG Broken Link Reports for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meg-broken-links\n"
+"POT-Creation-Date: 2026-12-27T04:37:36+03:00\n"
+"PO-Revision-Date: 2026-12-27 04:54+0300\n"
+"Last-Translator: MEG Venture\n"
+"Language-Team: it_IT\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: meg-broken-links\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: meg-broken-links.php
+msgid "MEG Broken Link Reports for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: meg-broken-links.php
+msgid ""
+"Visitors report broken pages and downloads; missing addresses are counted "
+"and redirected; product links are checked in the background."
+msgstr ""
+"I visitatori segnalano pagine e download non funzionanti; gli indirizzi "
+"mancanti vengono contati e reindirizzati; i link dei prodotti vengono "
+"controllati in background."
+
+#. Author of the plugin
+#: meg-broken-links.php
+msgid "MEG Venture"
+msgstr ""
+
+#. Author URI of the plugin
+#: meg-broken-links.php
+msgid "https://megventure.com"
+msgstr ""
+
+#: includes/class-admin.php:41 includes/class-admin.php:284
+#: includes/class-settings.php:131
+msgid "Link reports"
+msgstr "Segnalazioni dei link"
+
+#: includes/class-admin.php:141
+msgid "You are not allowed to do this."
+msgstr "Non è consentito eseguire questa operazione."
+
+#: includes/class-admin.php:247
+msgid "Saved."
+msgstr "Salvato."
+
+#: includes/class-admin.php:248
+msgid "Redirect saved. It applies while the old address is not found."
+msgstr ""
+"Reindirizzamento salvato. Si applica finché l'indirizzo vecchio non viene "
+"trovato."
+
+#: includes/class-admin.php:249
+msgid "Enter the old address. The home page cannot be redirected."
+msgstr ""
+"Inserire l'indirizzo vecchio. La home page non può essere reindirizzata."
+
+#: includes/class-admin.php:250
+msgid "This address has hidden parts, so it cannot be redirected."
+msgstr ""
+"Questo indirizzo contiene parti nascoste, quindi non può essere "
+"reindirizzato."
+
+#: includes/class-admin.php:251
+msgid "The new address must be a page of this site, such as /shop."
+msgstr ""
+"Il nuovo indirizzo deve essere una pagina di questo sito, ad esempio /shop."
+
+#: includes/class-admin.php:252
+msgid "The old and the new address are the same."
+msgstr "L'indirizzo vecchio e quello nuovo sono uguali."
+
+#: includes/class-admin.php:253
+msgid "The new address is redirected itself. Enter the final address."
+msgstr ""
+"Anche il nuovo indirizzo viene reindirizzato. Inserire l'indirizzo finale."
+
+#: includes/class-admin.php:277
+msgid "Reports"
+msgstr "Segnalazioni"
+
+#: includes/class-admin.php:278 includes/class-settings.php:220
+msgid "Page not found log"
+msgstr "Registro pagine non trovate"
+
+#: includes/class-admin.php:279
+msgid "Redirects"
+msgstr "Reindirizzamenti"
+
+#: includes/class-admin.php:280 includes/class-settings.php:243
+msgid "Link check"
+msgstr "Controllo dei link"
+
+#. translators: %s: number of rows.
+#: includes/class-admin.php:330
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s elemento"
+msgstr[1] "%s elementi"
+
+#: includes/class-admin.php:384
+msgid "All"
+msgstr "Tutte"
+
+#: includes/class-admin.php:393
+msgid "No reports."
+msgstr "Nessuna segnalazione."
+
+#: includes/class-admin.php:398
+msgid "Bulk action"
+msgstr "Azione di gruppo"
+
+#: includes/class-admin.php:398
+msgid "Bulk actions"
+msgstr "Azioni di gruppo"
+
+#. translators: %s: status.
+#: includes/class-admin.php:402
+#, php-format
+msgid "Set to: %s"
+msgstr "Imposta su: %s"
+
+#: includes/class-admin.php:405 includes/class-admin.php:533
+#: includes/class-admin.php:567
+msgid "Delete"
+msgstr "Elimina"
+
+#: includes/class-admin.php:405
+msgid "Apply"
+msgstr "Applica"
+
+#: includes/class-admin.php:407
+msgid "Report"
+msgstr "Segnalazione"
+
+#: includes/class-admin.php:407 includes/class-admin.php:424
+#: includes/class-privacy.php:112
+msgid "Message"
+msgstr "Messaggio"
+
+#: includes/class-admin.php:407 includes/class-admin.php:431
+msgid "About"
+msgstr "Riguarda"
+
+#: includes/class-admin.php:407 includes/class-admin.php:454
+msgid "Status and note"
+msgstr "Stato e nota"
+
+#. translators: %d: report number.
+#: includes/class-admin.php:414
+#, php-format
+msgid "Report #%d"
+msgstr "Segnalazione n. %d"
+
+#: includes/class-admin.php:416
+msgid "Guest"
+msgstr "Ospite"
+
+#: includes/class-admin.php:421
+msgid "Reply by e-mail"
+msgstr "Rispondi via e-mail"
+
+#. translators: %s: number.
+#: includes/class-admin.php:428
+#, php-format
+msgid "Received %s more time"
+msgid_plural "Received %s more times"
+msgstr[0] "Ricevuto altre %s volta"
+msgstr[1] "Ricevuto altre %s volte"
+
+#. translators: %d: product number.
+#: includes/class-admin.php:437
+#, php-format
+msgid "Product #%d"
+msgstr "Prodotto n. %d"
+
+#. translators: %s: order number.
+#: includes/class-admin.php:446
+#, php-format
+msgid "Order #%s"
+msgstr "Ordine n. %s"
+
+#: includes/class-admin.php:456
+msgid "Status"
+msgstr "Stato"
+
+#: includes/class-admin.php:462
+msgid "Internal note"
+msgstr "Nota interna"
+
+#: includes/class-admin.php:463
+msgid "Save"
+msgstr "Salva"
+
+#: includes/class-admin.php:479
+msgid ""
+"Most visited first. \"From this site\" counts visits that came from one of "
+"your own pages: fix those first."
+msgstr ""
+"Prima i più visitati. «Da questo sito» conta le visite arrivate da una delle"
+" proprie pagine: conviene correggere prima questi indirizzi."
+
+#: includes/class-admin.php:482
+msgid "Nothing logged yet."
+msgstr "Nessun dato registrato finora."
+
+#: includes/class-admin.php:487
+msgid "New"
+msgstr "Nuovo"
+
+#: includes/class-admin.php:488
+msgid "Redirected"
+msgstr "Reindirizzato"
+
+#: includes/class-admin.php:489
+msgid "Ignored"
+msgstr "Ignorato"
+
+#: includes/class-admin.php:490
+msgid "Fixed"
+msgstr "Risolto"
+
+#: includes/class-admin.php:493 includes/class-admin.php:620
+#: includes/class-admin.php:632
+msgid "Address"
+msgstr "Indirizzo"
+
+#: includes/class-admin.php:493 includes/class-admin.php:503
+msgid "Visits"
+msgstr "Visite"
+
+#: includes/class-admin.php:493 includes/class-admin.php:506
+msgid "Last visit"
+msgstr "Ultima visita"
+
+#: includes/class-admin.php:493 includes/class-admin.php:561
+msgid "Action"
+msgstr "Azione"
+
+#. translators: %s: address of the referring page.
+#: includes/class-admin.php:500
+#, php-format
+msgid "Last linked from %s"
+msgstr "Ultimo link da %s"
+
+#. translators: 1: visits by people, 2: visits by robots, 3: visits from this
+#. site.
+#: includes/class-admin.php:505
+#, php-format
+msgid "People %1$s, robots %2$s, from this site %3$s"
+msgstr "Persone %1$s, robot %2$s, da questo sito %3$s"
+
+#. translators: %s: product or category name.
+#: includes/class-admin.php:521
+#, php-format
+msgid "Redirect to \"%s\""
+msgstr "Reindirizza a «%s»"
+
+#: includes/class-admin.php:526
+msgid "Redirect…"
+msgstr "Reindirizza…"
+
+#: includes/class-admin.php:530
+msgid "Ignore"
+msgstr "Ignora"
+
+#: includes/class-admin.php:551
+msgid ""
+"A permanent (301) redirect from an address that is not found to a page of "
+"this site. Existing pages are never redirected."
+msgstr ""
+"Un reindirizzamento permanente (301) da un indirizzo non trovato verso una "
+"pagina di questo sito. Le pagine esistenti non vengono mai reindirizzate."
+
+#: includes/class-admin.php:553 includes/class-admin.php:561
+msgid "Old address"
+msgstr "Indirizzo vecchio"
+
+#: includes/class-admin.php:554
+msgid "New address on this site"
+msgstr "Nuovo indirizzo su questo sito"
+
+#: includes/class-admin.php:555
+msgid "Add redirect"
+msgstr "Aggiungi reindirizzamento"
+
+#: includes/class-admin.php:561 includes/class-admin.php:565
+msgid "New address"
+msgstr "Nuovo indirizzo"
+
+#: includes/class-admin.php:561 includes/class-admin.php:566
+msgid "Used"
+msgstr "Usato"
+
+#: includes/class-admin.php:587
+msgid ""
+"Links and images of published product descriptions and the files of "
+"downloadable products are checked, including addresses on other sites."
+msgstr ""
+"Vengono controllati i link e le immagini delle descrizioni dei prodotti "
+"pubblicate e i file dei prodotti scaricabili, compresi gli indirizzi di "
+"altri siti."
+
+#: includes/class-admin.php:588
+msgid ""
+"Links and images of published product descriptions and the files of "
+"downloadable products are checked. Addresses on other sites are not "
+"contacted."
+msgstr ""
+"Vengono controllati i link e le immagini delle descrizioni dei prodotti "
+"pubblicate e i file dei prodotti scaricabili. Gli indirizzi di altri siti "
+"non vengono contattati."
+
+#. translators: 1: products read, 2: addresses checked.
+#: includes/class-admin.php:593
+#, php-format
+msgid ""
+"Running: %1$s products read, %2$s addresses checked. Reload to see progress."
+msgstr ""
+"In corso: letti %1$s prodotti, controllati %2$s indirizzi. Ricarichi la "
+"pagina per vedere l'avanzamento."
+
+#: includes/class-admin.php:594
+msgid "Stop"
+msgstr "Interrompi"
+
+#. translators: 1: date, 2: products read, 3: addresses checked.
+#: includes/class-admin.php:598
+#, php-format
+msgid "Last check finished %1$s: %2$s products, %3$s addresses."
+msgstr "Ultimo controllo terminato il %1$s: %2$s prodotti, %3$s indirizzi."
+
+#: includes/class-admin.php:601
+msgid "Check now"
+msgstr "Controlla ora"
+
+#: includes/class-admin.php:605
+msgid "The list is full; not every address was checked."
+msgstr "L'elenco è pieno; non tutti gli indirizzi sono stati controllati."
+
+#: includes/class-admin.php:615
+msgid "No broken links found."
+msgstr "Nessun link non funzionante trovato."
+
+#: includes/class-admin.php:620
+msgid "Product"
+msgstr "Prodotto"
+
+#: includes/class-admin.php:620 includes/class-admin.php:633
+msgid "Where"
+msgstr "Dove"
+
+#: includes/class-admin.php:620 includes/class-admin.php:634
+msgid "Result"
+msgstr "Esito"
+
+#: includes/class-admin.php:626
+msgid "Not found"
+msgstr "Non trovato"
+
+#: includes/class-admin.php:627
+msgid "Server error or redirect loop"
+msgstr "Errore del server o ciclo di reindirizzamento"
+
+#: includes/class-admin.php:628
+msgid "No answer"
+msgstr "Nessuna risposta"
+
+#: includes/class-admin.php:633
+msgid "Download file"
+msgstr "File da scaricare"
+
+#: includes/class-admin.php:633
+msgid "Description"
+msgstr "Descrizione"
+
+#: includes/class-privacy.php:41 includes/class-privacy.php:56
+#: includes/class-privacy.php:131 includes/class-settings.php:194
+msgid "Problem reports"
+msgstr "Segnalazioni di problemi"
+
+#: includes/class-privacy.php:110
+msgid "Date (UTC)"
+msgstr "Data (UTC)"
+
+#: includes/class-privacy.php:111
+msgid "Problem"
+msgstr "Problema"
+
+#: includes/class-privacy.php:113
+msgid "Page"
+msgstr "Pagina"
+
+#: includes/class-privacy.php:114
+msgid "E-mail"
+msgstr "E-mail"
+
+#: includes/class-privacy.php:115
+msgid "Consent (UTC)"
+msgstr "Consenso (UTC)"
+
+#: includes/class-privacy.php:116
+msgid "Order"
+msgstr "Ordine"
+
+#: includes/class-privacy.php:192
+msgid ""
+"When you report a problem, we store what you write, the page, the time, your"
+" account or (if you give it) your e-mail address, and a random number kept "
+"in a cookie for 30 days to limit misuse. Reports are deleted after the "
+"retention period. Addresses that were not found are counted without IP "
+"addresses or browser names."
+msgstr ""
+"Quando segnala un problema, conserviamo il testo inserito, la pagina, "
+"l'orario, il suo account o (se lo indica) il suo indirizzo e-mail, e un "
+"numero casuale salvato in un cookie per 30 giorni per limitare gli abusi. Le"
+" segnalazioni vengono eliminate al termine del periodo di conservazione. Gli"
+" indirizzi non trovati vengono conteggiati senza indirizzi IP né nomi di "
+"browser."
+
+#: includes/class-reports.php:44 includes/emails/class-report-email.php:54
+msgid "A link does not work"
+msgstr "Un link non funziona"
+
+#: includes/class-reports.php:45
+msgid "The page does not work"
+msgstr "La pagina non funziona"
+
+#: includes/class-reports.php:46
+msgid "An image is missing or broken"
+msgstr "Un'immagine manca o non funziona"
+
+#: includes/class-reports.php:47
+msgid "The price looks wrong"
+msgstr "Il prezzo sembra sbagliato"
+
+#: includes/class-reports.php:48
+msgid "Information is wrong or missing"
+msgstr "Le informazioni sono errate o mancanti"
+
+#: includes/class-reports.php:49
+msgid "A download does not work"
+msgstr "Un download non funziona"
+
+#: includes/class-reports.php:50
+msgid "Something else"
+msgstr "Altro"
+
+#: includes/class-reports.php:61
+msgid "Open"
+msgstr "Aperta"
+
+#: includes/class-reports.php:62
+msgid "In progress"
+msgstr "In corso"
+
+#: includes/class-reports.php:63
+msgid "Resolved"
+msgstr "Risolta"
+
+#: includes/class-reports.php:64
+msgid "Spam"
+msgstr "Spam"
+
+#: includes/class-reports.php:65
+msgid "Duplicate"
+msgstr "Duplicata"
+
+#: includes/class-reports.php:159
+msgid "Choose what is wrong."
+msgstr "Scelga che cosa non va."
+
+#: includes/class-reports.php:160
+msgid "Describe the problem in at least 10 characters."
+msgstr "Descriva il problema con almeno 10 caratteri."
+
+#: includes/class-reports.php:161
+msgid "The description is too long. Use at most 1000 characters."
+msgstr "La descrizione è troppo lunga. Usi al massimo 1000 caratteri."
+
+#: includes/class-reports.php:162
+msgid "Use at most three web addresses in the description."
+msgstr "Usi al massimo tre indirizzi web nella descrizione."
+
+#: includes/class-reports.php:163
+msgid "Enter a valid e-mail address, or leave the field empty."
+msgstr "Inserisca un indirizzo e-mail valido oppure lasci vuoto il campo."
+
+#: includes/class-reports.php:164
+msgid "Tick the box to be contacted, or remove your e-mail address."
+msgstr ""
+"Selezioni la casella per essere contattato oppure rimuova il suo indirizzo "
+"e-mail."
+
+#: includes/class-reports.php:165
+msgid "That was quick. Wait a few seconds and send again."
+msgstr "Troppo veloce. Attenda qualche secondo e invii di nuovo."
+
+#: includes/class-reports.php:166
+msgid "You have sent several reports in a short time. Try again in an hour."
+msgstr "Ha inviato più segnalazioni in poco tempo. Riprovi tra un'ora."
+
+#: includes/class-reports.php:167
+msgid ""
+"The shop is receiving too many reports right now, so yours was not saved. "
+"Please try again later or contact the shop."
+msgstr ""
+"Il negozio sta ricevendo troppe segnalazioni in questo momento, quindi la "
+"sua non è stata salvata. Riprovi più tardi o contatti il negozio."
+
+#: includes/class-reports.php:168
+msgid ""
+"The shop cannot store more reports at the moment, so yours was not saved. "
+"Please contact the shop."
+msgstr ""
+"Il negozio non può memorizzare altre segnalazioni in questo momento, quindi "
+"la sua non è stata salvata. Contatti il negozio."
+
+#: includes/class-reports.php:169
+msgid "Sign in to send a report."
+msgstr "Acceda per inviare una segnalazione."
+
+#: includes/class-reports.php:170
+msgid "Thank you. Your report has been received."
+msgstr "Grazie. La sua segnalazione è stata ricevuta."
+
+#: includes/class-reports.php:171
+msgid "The report could not be sent. Reload the page and try again."
+msgstr ""
+"Non è stato possibile inviare la segnalazione. Ricarichi la pagina e "
+"riprovi."
+
+#. translators: %d: report number.
+#: includes/class-reports.php:478
+#, php-format
+msgid ""
+"The customer reported a problem with a purchased product (report #%d under "
+"WooCommerce > Link reports)."
+msgstr ""
+"Il cliente ha segnalato un problema con un prodotto acquistato (segnalazione"
+" n. %d in WooCommerce > Segnalazioni dei link)."
+
+#: includes/class-settings.php:91 includes/class-settings.php:208
+msgid ""
+"I agree that my e-mail address is used to contact me about this report."
+msgstr ""
+"Accetto che il mio indirizzo e-mail venga utilizzato per contattarmi "
+"riguardo a questa segnalazione."
+
+#: includes/class-settings.php:195
+msgid ""
+"The shortcode [megv_report_problem] adds the button anywhere else. Customers"
+" also find it next to their downloads in My account."
+msgstr ""
+"Lo shortcode [megv_report_problem] aggiunge il pulsante in qualsiasi altra "
+"posizione. I clienti lo trovano anche accanto ai download nella sezione «Il "
+"mio account»."
+
+#: includes/class-settings.php:197
+msgid "Product pages"
+msgstr "Pagine prodotto"
+
+#: includes/class-settings.php:197
+msgid "Show the report button on product pages"
+msgstr "Mostra il pulsante di segnalazione nelle pagine prodotto"
+
+#: includes/class-settings.php:198
+msgid "\"Page not found\" page"
+msgstr "Pagina «Non trovata»"
+
+#: includes/class-settings.php:198
+msgid "Show the report button on the page not found page"
+msgstr "Mostra il pulsante di segnalazione nella pagina non trovata"
+
+#: includes/class-settings.php:199
+msgid "All pages"
+msgstr "Tutte le pagine"
+
+#: includes/class-settings.php:199
+msgid "Show a report link at the bottom of every page"
+msgstr "Mostra un link di segnalazione in fondo a ogni pagina"
+
+#: includes/class-settings.php:200
+msgid "Guests"
+msgstr "Ospiti"
+
+#: includes/class-settings.php:200
+msgid "Let visitors report without an account"
+msgstr "Consenti di segnalare senza account"
+
+#: includes/class-settings.php:201
+msgid "E-mail address"
+msgstr "Indirizzo e-mail"
+
+#: includes/class-settings.php:201
+msgid "Offer guests an optional e-mail field"
+msgstr "Offri agli ospiti un campo e-mail facoltativo"
+
+#: includes/class-settings.php:204
+msgid "Consent text"
+msgstr "Testo del consenso"
+
+#: includes/class-settings.php:210
+msgid "Most new reports an hour"
+msgstr "Nuove segnalazioni massime all'ora"
+
+#: includes/class-settings.php:210
+msgid ""
+"For all visitors together. Above it, visitors are told that their report was"
+" not saved, and the shop gets one e-mail a day. Identical reports are "
+"counted on one row."
+msgstr ""
+"Per tutti i visitatori insieme. Oltre questo limite, ai visitatori viene "
+"comunicato che la segnalazione non è stata salvata, e il negozio riceve una "
+"e-mail al giorno. Le segnalazioni identiche vengono conteggiate su un'unica "
+"riga."
+
+#: includes/class-settings.php:211
+msgid "Most reports kept"
+msgstr "Segnalazioni conservate al massimo"
+
+#: includes/class-settings.php:211
+msgid "When full, finished, spam and duplicate reports are removed first."
+msgstr ""
+"Quando è pieno, vengono eliminate per prime le segnalazioni risolte, lo spam"
+" e i duplicati."
+
+#: includes/class-settings.php:212
+msgid "Delete reports after (days)"
+msgstr "Elimina segnalazioni dopo (giorni)"
+
+#: includes/class-settings.php:221
+msgid ""
+"IP addresses and browser names are never stored. A page served by a full-"
+"page cache is not counted again until the cache expires."
+msgstr ""
+"Gli indirizzi IP e i nomi dei browser non vengono mai memorizzati. Una "
+"pagina servita da una cache di pagina completa non viene conteggiata di "
+"nuovo finché la cache non scade."
+
+#: includes/class-settings.php:223
+msgid "Log"
+msgstr "Registro"
+
+#: includes/class-settings.php:223
+msgid "Count visits to addresses that are not found"
+msgstr "Conteggia le visite a indirizzi non trovati"
+
+#: includes/class-settings.php:224
+msgid "Robots"
+msgstr "Robot"
+
+#: includes/class-settings.php:224
+msgid ""
+"Also count visits of search engines and other robots, in their own column"
+msgstr ""
+"Conteggia anche le visite di motori di ricerca e altri robot, in una colonna"
+" separata"
+
+#: includes/class-settings.php:225
+msgid "Query strings"
+msgstr "Stringhe di query"
+
+#: includes/class-settings.php:225
+msgid ""
+"Keep the part after \"?\" (e-mail addresses, keys and similar values are "
+"hidden)"
+msgstr ""
+"Conserva la parte dopo «?» (indirizzi e-mail, chiavi e valori simili vengono"
+" nascosti)"
+
+#: includes/class-settings.php:228
+msgid "Never log"
+msgstr "Non registrare mai"
+
+#: includes/class-settings.php:229
+msgid "One pattern per line; * stands for any characters."
+msgstr "Un modello per riga; * rappresenta qualsiasi carattere."
+
+#: includes/class-settings.php:234
+msgid "Most addresses kept"
+msgstr "Indirizzi conservati al massimo"
+
+#: includes/class-settings.php:234
+msgid "When full, the least visited and oldest addresses are removed."
+msgstr ""
+"Quando è pieno, vengono eliminati gli indirizzi meno visitati e più vecchi."
+
+#: includes/class-settings.php:235
+msgid "Forget addresses not visited for (days)"
+msgstr "Dimentica indirizzi non visitati da (giorni)"
+
+#: includes/class-settings.php:244
+msgid ""
+"Checks the links and images of product descriptions and the files of "
+"downloadable products, a few at a time in the background."
+msgstr ""
+"Controlla i link e le immagini delle descrizioni dei prodotti e i file dei "
+"prodotti scaricabili, alcuni alla volta in background."
+
+#: includes/class-settings.php:246
+msgid "Other sites"
+msgstr "Altri siti"
+
+#: includes/class-settings.php:246
+msgid ""
+"Also send requests to addresses on other sites (your server contacts them)"
+msgstr ""
+"Invia anche richieste agli indirizzi di altri siti (il suo server li "
+"contatta)"
+
+#: includes/class-settings.php:247
+msgid "Schedule"
+msgstr "Pianificazione"
+
+#: includes/class-settings.php:247
+msgid "Run the check every week"
+msgstr "Esegui il controllo ogni settimana"
+
+#: includes/class-settings.php:248
+msgid "Uninstall"
+msgstr "Disinstallazione"
+
+#: includes/class-settings.php:248
+msgid ""
+"Delete reports, logs, redirects and settings when the plugin is deleted"
+msgstr ""
+"Elimina segnalazioni, registri, reindirizzamenti e impostazioni quando si "
+"elimina il plugin"
+
+#: includes/class-settings.php:268
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: includes/class-storefront.php:141 includes/class-storefront.php:158
+#: includes/class-storefront.php:315
+msgid "Report a problem with this page"
+msgstr "Segnala un problema con questa pagina"
+
+#: includes/class-storefront.php:212
+msgid "Report this missing page"
+msgstr "Segnala questa pagina mancante"
+
+#. translators: %s: product name.
+#: includes/class-storefront.php:290
+#, php-format
+msgid "Report a download problem: %s"
+msgstr "Segnala un problema con il download: %s"
+
+#: includes/class-storefront.php:338
+msgid "Report a problem"
+msgstr "Segnala un problema"
+
+#: includes/class-storefront.php:339
+msgid "Close"
+msgstr "Chiudi"
+
+#: includes/class-storefront.php:343
+msgid "What is wrong?"
+msgstr "Che cosa non va?"
+
+#: includes/class-storefront.php:351
+msgid "Describe the problem"
+msgstr "Descriva il problema"
+
+#: includes/class-storefront.php:356
+msgid "Your e-mail address (optional)"
+msgstr "Il suo indirizzo e-mail (facoltativo)"
+
+#: includes/class-storefront.php:369
+msgid "Send report"
+msgstr "Invia segnalazione"
+
+#: includes/emails/class-limit-email.php:22
+msgid "Problem reports refused"
+msgstr "Segnalazioni di problemi rifiutate"
+
+#: includes/emails/class-limit-email.php:23
+msgid ""
+"Sent to the shop when the hourly limit or the largest number of kept reports"
+" is reached, at most once a day."
+msgstr ""
+"Inviato al negozio quando viene raggiunto il limite orario o il numero "
+"massimo di segnalazioni conservate, al massimo una volta al giorno."
+
+#: includes/emails/class-limit-email.php:36
+msgid "[{site_title}] Problem reports are being refused"
+msgstr "[{site_title}] Le segnalazioni di problemi vengono rifiutate"
+
+#: includes/emails/class-limit-email.php:45
+msgid "Problem reports are being refused"
+msgstr "Le segnalazioni di problemi vengono rifiutate"
+
+#: includes/emails/class-limit-email.php:54
+msgid ""
+"A limit was reached, so some visitors were told that their report was not "
+"saved. This can be a wave of spam. Check the reports, mark or delete the "
+"unwanted ones, and change the limits in the settings if needed."
+msgstr ""
+"È stato raggiunto un limite, quindi ad alcuni visitatori è stato comunicato "
+"che la loro segnalazione non è stata salvata. Potrebbe trattarsi di "
+"un'ondata di spam. Controlli le segnalazioni, contrassegni o elimini quelle "
+"indesiderate e, se necessario, modifichi i limiti nelle impostazioni."
+
+#: includes/emails/class-report-email.php:22
+msgid "New problem report"
+msgstr "Nuova segnalazione di problema"
+
+#: includes/emails/class-report-email.php:23
+msgid ""
+"Sent to the shop when a visitor reports a problem, at most 10 an hour and 50"
+" a day."
+msgstr ""
+"Inviato al negozio quando un visitatore segnala un problema, al massimo 10 "
+"all'ora e 50 al giorno."
+
+#: includes/emails/class-report-email.php:36
+msgid "[{site_title}] A problem was reported"
+msgstr "[{site_title}] È stato segnalato un problema"
+
+#: includes/emails/class-report-email.php:45
+msgid "A problem was reported"
+msgstr "È stato segnalato un problema"
+
+#: includes/emails/class-report-email.php:54
+msgid "The link to the size guide opens an empty page."
+msgstr "Il link alla guida alle taglie apre una pagina vuota."
+
+#: includes/emails/class-shop-email.php:77
+msgid "Open the reports"
+msgstr "Apri le segnalazioni"
+
+#: includes/emails/class-shop-email.php:106
+msgid "Recipients"
+msgstr "Destinatari"
+
+#. translators: %s: e-mail address.
+#: includes/emails/class-shop-email.php:109
+#, php-format
+msgid "Separate several addresses with commas. Empty: %s."
+msgstr "Separi più indirizzi con virgole. Vuoto: %s."
+
+#: includes/emails/class-summary-email.php:24
+msgid "Weekly link summary"
+msgstr "Riepilogo settimanale dei link"
+
+#: includes/emails/class-summary-email.php:25
+msgid ""
+"Open reports and the most visited missing addresses of the week. Not sent "
+"when there is nothing to report."
+msgstr ""
+"Segnalazioni aperte e indirizzi mancanti più visitati della settimana. Non "
+"inviato quando non c'è nulla da segnalare."
+
+#: includes/emails/class-summary-email.php:49
+msgid "[{site_title}] Broken links this week"
+msgstr "[{site_title}] Link non funzionanti questa settimana"
+
+#: includes/emails/class-summary-email.php:58
+msgid "Broken links this week"
+msgstr "Link non funzionanti questa settimana"
+
+#: includes/emails/class-summary-email.php:67
+msgid "Open reports: 2"
+msgstr "Segnalazioni aperte: 2"
+
+#. translators: %d: number of reports.
+#: includes/emails/class-summary-email.php:90
+#, php-format
+msgid "Open reports: %d"
+msgstr "Segnalazioni aperte: %d"
+
+#: includes/emails/class-summary-email.php:93
+msgid "Missing addresses visited this week, with their total visits:"
+msgstr "Indirizzi mancanti visitati questa settimana, con le visite totali:"
+
+#: meg-broken-links.php:111
+msgid ""
+"MEG Broken Link Reports for WooCommerce needs WooCommerce to be installed "
+"and active."
+msgstr ""
+"MEG Broken Link Reports for WooCommerce richiede che WooCommerce sia "
+"installato e attivo."

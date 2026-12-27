@@ -1,0 +1,879 @@
+# Copyright (C) 2026 MEG Venture
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MEG Broken Link Reports for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meg-broken-links\n"
+"POT-Creation-Date: 2026-12-27T04:37:36+03:00\n"
+"PO-Revision-Date: 2026-12-27 04:54+0300\n"
+"Last-Translator: MEG Venture\n"
+"Language-Team: tr_TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: meg-broken-links\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: meg-broken-links.php
+msgid "MEG Broken Link Reports for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: meg-broken-links.php
+msgid ""
+"Visitors report broken pages and downloads; missing addresses are counted "
+"and redirected; product links are checked in the background."
+msgstr ""
+"Ziyaretçiler çalışmayan sayfaları ve indirmeleri bildirir; bulunamayan "
+"adresler sayılır ve yönlendirilir; ürün bağlantıları arka planda denetlenir."
+
+#. Author of the plugin
+#: meg-broken-links.php
+msgid "MEG Venture"
+msgstr ""
+
+#. Author URI of the plugin
+#: meg-broken-links.php
+msgid "https://megventure.com"
+msgstr ""
+
+#: includes/class-admin.php:41 includes/class-admin.php:284
+#: includes/class-settings.php:131
+msgid "Link reports"
+msgstr "Bağlantı bildirimleri"
+
+#: includes/class-admin.php:141
+msgid "You are not allowed to do this."
+msgstr "Bunu yapmaya yetkiniz yok."
+
+#: includes/class-admin.php:247
+msgid "Saved."
+msgstr "Kaydedildi."
+
+#: includes/class-admin.php:248
+msgid "Redirect saved. It applies while the old address is not found."
+msgstr "Yönlendirme kaydedildi. Eski adres bulunamadığı sürece uygulanır."
+
+#: includes/class-admin.php:249
+msgid "Enter the old address. The home page cannot be redirected."
+msgstr "Eski adresi girin. Ana sayfa yönlendirilemez."
+
+#: includes/class-admin.php:250
+msgid "This address has hidden parts, so it cannot be redirected."
+msgstr "Bu adres gizli bölümler içerdiği için yönlendirilemez."
+
+#: includes/class-admin.php:251
+msgid "The new address must be a page of this site, such as /shop."
+msgstr "Yeni adres bu sitenin bir sayfası olmalıdır, örneğin /shop."
+
+#: includes/class-admin.php:252
+msgid "The old and the new address are the same."
+msgstr "Eski ve yeni adres aynı."
+
+#: includes/class-admin.php:253
+msgid "The new address is redirected itself. Enter the final address."
+msgstr "Yeni adresin kendisi de yönlendiriliyor. Son adresi girin."
+
+#: includes/class-admin.php:277
+msgid "Reports"
+msgstr "Bildirimler"
+
+#: includes/class-admin.php:278 includes/class-settings.php:220
+msgid "Page not found log"
+msgstr "Bulunamayan sayfa günlüğü"
+
+#: includes/class-admin.php:279
+msgid "Redirects"
+msgstr "Yönlendirmeler"
+
+#: includes/class-admin.php:280 includes/class-settings.php:243
+msgid "Link check"
+msgstr "Bağlantı denetimi"
+
+#. translators: %s: number of rows.
+#: includes/class-admin.php:330
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s öğe"
+msgstr[1] "%s öğe"
+
+#: includes/class-admin.php:384
+msgid "All"
+msgstr "Tümü"
+
+#: includes/class-admin.php:393
+msgid "No reports."
+msgstr "Bildirim yok."
+
+#: includes/class-admin.php:398
+msgid "Bulk action"
+msgstr "Toplu işlem"
+
+#: includes/class-admin.php:398
+msgid "Bulk actions"
+msgstr "Toplu işlemler"
+
+#. translators: %s: status.
+#: includes/class-admin.php:402
+#, php-format
+msgid "Set to: %s"
+msgstr "Şuna ayarla: %s"
+
+#: includes/class-admin.php:405 includes/class-admin.php:533
+#: includes/class-admin.php:567
+msgid "Delete"
+msgstr "Sil"
+
+#: includes/class-admin.php:405
+msgid "Apply"
+msgstr "Uygula"
+
+#: includes/class-admin.php:407
+msgid "Report"
+msgstr "Bildirim"
+
+#: includes/class-admin.php:407 includes/class-admin.php:424
+#: includes/class-privacy.php:112
+msgid "Message"
+msgstr "Mesaj"
+
+#: includes/class-admin.php:407 includes/class-admin.php:431
+msgid "About"
+msgstr "Konu"
+
+#: includes/class-admin.php:407 includes/class-admin.php:454
+msgid "Status and note"
+msgstr "Durum ve not"
+
+#. translators: %d: report number.
+#: includes/class-admin.php:414
+#, php-format
+msgid "Report #%d"
+msgstr "Bildirim #%d"
+
+#: includes/class-admin.php:416
+msgid "Guest"
+msgstr "Misafir"
+
+#: includes/class-admin.php:421
+msgid "Reply by e-mail"
+msgstr "E-postayla yanıtla"
+
+#. translators: %s: number.
+#: includes/class-admin.php:428
+#, php-format
+msgid "Received %s more time"
+msgid_plural "Received %s more times"
+msgstr[0] "%s kez daha alındı"
+msgstr[1] "%s kez daha alındı"
+
+#. translators: %d: product number.
+#: includes/class-admin.php:437
+#, php-format
+msgid "Product #%d"
+msgstr "Ürün #%d"
+
+#. translators: %s: order number.
+#: includes/class-admin.php:446
+#, php-format
+msgid "Order #%s"
+msgstr "Sipariş #%s"
+
+#: includes/class-admin.php:456
+msgid "Status"
+msgstr "Durum"
+
+#: includes/class-admin.php:462
+msgid "Internal note"
+msgstr "Dahili not"
+
+#: includes/class-admin.php:463
+msgid "Save"
+msgstr "Kaydet"
+
+#: includes/class-admin.php:479
+msgid ""
+"Most visited first. \"From this site\" counts visits that came from one of "
+"your own pages: fix those first."
+msgstr ""
+"En çok ziyaret edilen önce. «Bu siteden» sütunu kendi sayfalarınızdan gelen "
+"ziyaretleri sayar: bunları önce düzeltin."
+
+#: includes/class-admin.php:482
+msgid "Nothing logged yet."
+msgstr "Henüz kayıt yok."
+
+#: includes/class-admin.php:487
+msgid "New"
+msgstr "Yeni"
+
+#: includes/class-admin.php:488
+msgid "Redirected"
+msgstr "Yönlendirildi"
+
+#: includes/class-admin.php:489
+msgid "Ignored"
+msgstr "Yok sayıldı"
+
+#: includes/class-admin.php:490
+msgid "Fixed"
+msgstr "Düzeltildi"
+
+#: includes/class-admin.php:493 includes/class-admin.php:620
+#: includes/class-admin.php:632
+msgid "Address"
+msgstr "Adres"
+
+#: includes/class-admin.php:493 includes/class-admin.php:503
+msgid "Visits"
+msgstr "Ziyaretler"
+
+#: includes/class-admin.php:493 includes/class-admin.php:506
+msgid "Last visit"
+msgstr "Son ziyaret"
+
+#: includes/class-admin.php:493 includes/class-admin.php:561
+msgid "Action"
+msgstr "İşlem"
+
+#. translators: %s: address of the referring page.
+#: includes/class-admin.php:500
+#, php-format
+msgid "Last linked from %s"
+msgstr "Son bağlantı veren sayfa: %s"
+
+#. translators: 1: visits by people, 2: visits by robots, 3: visits from this
+#. site.
+#: includes/class-admin.php:505
+#, php-format
+msgid "People %1$s, robots %2$s, from this site %3$s"
+msgstr "İnsan %1$s, robot %2$s, bu siteden %3$s"
+
+#. translators: %s: product or category name.
+#: includes/class-admin.php:521
+#, php-format
+msgid "Redirect to \"%s\""
+msgstr "«%s» adresine yönlendir"
+
+#: includes/class-admin.php:526
+msgid "Redirect…"
+msgstr "Yönlendir…"
+
+#: includes/class-admin.php:530
+msgid "Ignore"
+msgstr "Yok say"
+
+#: includes/class-admin.php:551
+msgid ""
+"A permanent (301) redirect from an address that is not found to a page of "
+"this site. Existing pages are never redirected."
+msgstr ""
+"Bulunamayan bir adresten bu sitenin bir sayfasına kalıcı (301) yönlendirme. "
+"Var olan sayfalar asla yönlendirilmez."
+
+#: includes/class-admin.php:553 includes/class-admin.php:561
+msgid "Old address"
+msgstr "Eski adres"
+
+#: includes/class-admin.php:554
+msgid "New address on this site"
+msgstr "Bu sitedeki yeni adres"
+
+#: includes/class-admin.php:555
+msgid "Add redirect"
+msgstr "Yönlendirme ekle"
+
+#: includes/class-admin.php:561 includes/class-admin.php:565
+msgid "New address"
+msgstr "Yeni adres"
+
+#: includes/class-admin.php:561 includes/class-admin.php:566
+msgid "Used"
+msgstr "Kullanıldı"
+
+#: includes/class-admin.php:587
+msgid ""
+"Links and images of published product descriptions and the files of "
+"downloadable products are checked, including addresses on other sites."
+msgstr ""
+"Yayımlanmış ürün açıklamalarındaki bağlantılar ve görseller ile "
+"indirilebilir ürünlerin dosyaları denetlenir; diğer sitelerdeki adresler de "
+"dahildir."
+
+#: includes/class-admin.php:588
+msgid ""
+"Links and images of published product descriptions and the files of "
+"downloadable products are checked. Addresses on other sites are not "
+"contacted."
+msgstr ""
+"Yayımlanmış ürün açıklamalarındaki bağlantılar ve görseller ile "
+"indirilebilir ürünlerin dosyaları denetlenir. Diğer sitelerdeki adreslere "
+"istek gönderilmez."
+
+#. translators: 1: products read, 2: addresses checked.
+#: includes/class-admin.php:593
+#, php-format
+msgid ""
+"Running: %1$s products read, %2$s addresses checked. Reload to see progress."
+msgstr ""
+"Çalışıyor: %1$s ürün okundu, %2$s adres denetlendi. İlerlemeyi görmek için "
+"sayfayı yenileyin."
+
+#: includes/class-admin.php:594
+msgid "Stop"
+msgstr "Durdur"
+
+#. translators: 1: date, 2: products read, 3: addresses checked.
+#: includes/class-admin.php:598
+#, php-format
+msgid "Last check finished %1$s: %2$s products, %3$s addresses."
+msgstr "Son denetim %1$s tarihinde tamamlandı: %2$s ürün, %3$s adres."
+
+#: includes/class-admin.php:601
+msgid "Check now"
+msgstr "Şimdi denetle"
+
+#: includes/class-admin.php:605
+msgid "The list is full; not every address was checked."
+msgstr "Liste dolu; tüm adresler denetlenemedi."
+
+#: includes/class-admin.php:615
+msgid "No broken links found."
+msgstr "Kırık bağlantı bulunamadı."
+
+#: includes/class-admin.php:620
+msgid "Product"
+msgstr "Ürün"
+
+#: includes/class-admin.php:620 includes/class-admin.php:633
+msgid "Where"
+msgstr "Konum"
+
+#: includes/class-admin.php:620 includes/class-admin.php:634
+msgid "Result"
+msgstr "Sonuç"
+
+#: includes/class-admin.php:626
+msgid "Not found"
+msgstr "Bulunamadı"
+
+#: includes/class-admin.php:627
+msgid "Server error or redirect loop"
+msgstr "Sunucu hatası veya yönlendirme döngüsü"
+
+#: includes/class-admin.php:628
+msgid "No answer"
+msgstr "Yanıt yok"
+
+#: includes/class-admin.php:633
+msgid "Download file"
+msgstr "İndirme dosyası"
+
+#: includes/class-admin.php:633
+msgid "Description"
+msgstr "Açıklama"
+
+#: includes/class-privacy.php:41 includes/class-privacy.php:56
+#: includes/class-privacy.php:131 includes/class-settings.php:194
+msgid "Problem reports"
+msgstr "Sorun bildirimleri"
+
+#: includes/class-privacy.php:110
+msgid "Date (UTC)"
+msgstr "Tarih (UTC)"
+
+#: includes/class-privacy.php:111
+msgid "Problem"
+msgstr "Sorun"
+
+#: includes/class-privacy.php:113
+msgid "Page"
+msgstr "Sayfa"
+
+#: includes/class-privacy.php:114
+msgid "E-mail"
+msgstr "E-posta"
+
+#: includes/class-privacy.php:115
+msgid "Consent (UTC)"
+msgstr "Onay (UTC)"
+
+#: includes/class-privacy.php:116
+msgid "Order"
+msgstr "Sipariş"
+
+#: includes/class-privacy.php:192
+msgid ""
+"When you report a problem, we store what you write, the page, the time, your"
+" account or (if you give it) your e-mail address, and a random number kept "
+"in a cookie for 30 days to limit misuse. Reports are deleted after the "
+"retention period. Addresses that were not found are counted without IP "
+"addresses or browser names."
+msgstr ""
+"Bir sorun bildirdiğinizde yazdığınız metni, sayfayı, zamanı, hesabınızı veya"
+" (verirseniz) e-posta adresinizi ve kötüye kullanımı sınırlamak için 30 gün "
+"boyunca bir çerezde tutulan rastgele bir sayıyı saklarız. Bildirimler "
+"saklama süresinin sonunda silinir. Bulunamayan adresler IP adresi ya da "
+"tarayıcı adı olmadan sayılır."
+
+#: includes/class-reports.php:44 includes/emails/class-report-email.php:54
+msgid "A link does not work"
+msgstr "Bir bağlantı çalışmıyor"
+
+#: includes/class-reports.php:45
+msgid "The page does not work"
+msgstr "Sayfa çalışmıyor"
+
+#: includes/class-reports.php:46
+msgid "An image is missing or broken"
+msgstr "Bir görsel eksik veya bozuk"
+
+#: includes/class-reports.php:47
+msgid "The price looks wrong"
+msgstr "Fiyat yanlış görünüyor"
+
+#: includes/class-reports.php:48
+msgid "Information is wrong or missing"
+msgstr "Bilgi yanlış veya eksik"
+
+#: includes/class-reports.php:49
+msgid "A download does not work"
+msgstr "Bir indirme çalışmıyor"
+
+#: includes/class-reports.php:50
+msgid "Something else"
+msgstr "Başka bir şey"
+
+#: includes/class-reports.php:61
+msgid "Open"
+msgstr "Açık"
+
+#: includes/class-reports.php:62
+msgid "In progress"
+msgstr "Devam ediyor"
+
+#: includes/class-reports.php:63
+msgid "Resolved"
+msgstr "Çözüldü"
+
+#: includes/class-reports.php:64
+msgid "Spam"
+msgstr "İstenmeyen"
+
+#: includes/class-reports.php:65
+msgid "Duplicate"
+msgstr "Yinelenen"
+
+#: includes/class-reports.php:159
+msgid "Choose what is wrong."
+msgstr "Sorunun ne olduğunu seçin."
+
+#: includes/class-reports.php:160
+msgid "Describe the problem in at least 10 characters."
+msgstr "Sorunu en az 10 karakterle açıklayın."
+
+#: includes/class-reports.php:161
+msgid "The description is too long. Use at most 1000 characters."
+msgstr "Açıklama çok uzun. En fazla 1000 karakter kullanın."
+
+#: includes/class-reports.php:162
+msgid "Use at most three web addresses in the description."
+msgstr "Açıklamada en fazla üç web adresi kullanın."
+
+#: includes/class-reports.php:163
+msgid "Enter a valid e-mail address, or leave the field empty."
+msgstr "Geçerli bir e-posta adresi girin veya alanı boş bırakın."
+
+#: includes/class-reports.php:164
+msgid "Tick the box to be contacted, or remove your e-mail address."
+msgstr ""
+"Sizinle iletişime geçilmesi için kutuyu işaretleyin veya e-posta adresinizi "
+"kaldırın."
+
+#: includes/class-reports.php:165
+msgid "That was quick. Wait a few seconds and send again."
+msgstr "Çok hızlı! Birkaç saniye bekleyip yeniden gönderin."
+
+#: includes/class-reports.php:166
+msgid "You have sent several reports in a short time. Try again in an hour."
+msgstr ""
+"Kısa sürede birden fazla bildirim gönderdiniz. Bir saat sonra yeniden "
+"deneyin."
+
+#: includes/class-reports.php:167
+msgid ""
+"The shop is receiving too many reports right now, so yours was not saved. "
+"Please try again later or contact the shop."
+msgstr ""
+"Mağaza şu anda çok fazla bildirim alıyor, bu yüzden bildiriminiz "
+"kaydedilmedi. Lütfen daha sonra yeniden deneyin veya mağazayla iletişime "
+"geçin."
+
+#: includes/class-reports.php:168
+msgid ""
+"The shop cannot store more reports at the moment, so yours was not saved. "
+"Please contact the shop."
+msgstr ""
+"Mağaza şu anda daha fazla bildirim kaydedemiyor, bu yüzden bildiriminiz "
+"kaydedilmedi. Lütfen mağazayla iletişime geçin."
+
+#: includes/class-reports.php:169
+msgid "Sign in to send a report."
+msgstr "Bildirim göndermek için oturum açın."
+
+#: includes/class-reports.php:170
+msgid "Thank you. Your report has been received."
+msgstr "Teşekkür ederiz. Bildiriminiz alındı."
+
+#: includes/class-reports.php:171
+msgid "The report could not be sent. Reload the page and try again."
+msgstr "Bildirim gönderilemedi. Sayfayı yenileyip yeniden deneyin."
+
+#. translators: %d: report number.
+#: includes/class-reports.php:478
+#, php-format
+msgid ""
+"The customer reported a problem with a purchased product (report #%d under "
+"WooCommerce > Link reports)."
+msgstr ""
+"Müşteri satın alınan bir üründe sorun bildirdi (WooCommerce > Bağlantı "
+"bildirimleri altında bildirim #%d)."
+
+#: includes/class-settings.php:91 includes/class-settings.php:208
+msgid ""
+"I agree that my e-mail address is used to contact me about this report."
+msgstr ""
+"Bu bildirimle ilgili benimle iletişime geçilmesi için e-posta adresimin "
+"kullanılmasını kabul ediyorum."
+
+#: includes/class-settings.php:195
+msgid ""
+"The shortcode [megv_report_problem] adds the button anywhere else. Customers"
+" also find it next to their downloads in My account."
+msgstr ""
+"[megv_report_problem] kısa kodu düğmeyi başka her yere ekler. Müşteriler "
+"düğmeyi ayrıca Hesabım sayfasında indirmelerinin yanında da görür."
+
+#: includes/class-settings.php:197
+msgid "Product pages"
+msgstr "Ürün sayfaları"
+
+#: includes/class-settings.php:197
+msgid "Show the report button on product pages"
+msgstr "Ürün sayfalarında bildirim düğmesini göster"
+
+#: includes/class-settings.php:198
+msgid "\"Page not found\" page"
+msgstr "«Sayfa bulunamadı» sayfası"
+
+#: includes/class-settings.php:198
+msgid "Show the report button on the page not found page"
+msgstr "Bulunamayan sayfada bildirim düğmesini göster"
+
+#: includes/class-settings.php:199
+msgid "All pages"
+msgstr "Tüm sayfalar"
+
+#: includes/class-settings.php:199
+msgid "Show a report link at the bottom of every page"
+msgstr "Her sayfanın altında bir bildirim bağlantısı göster"
+
+#: includes/class-settings.php:200
+msgid "Guests"
+msgstr "Misafirler"
+
+#: includes/class-settings.php:200
+msgid "Let visitors report without an account"
+msgstr "Ziyaretçilerin hesap olmadan bildirim yapmasına izin ver"
+
+#: includes/class-settings.php:201
+msgid "E-mail address"
+msgstr "E-posta adresi"
+
+#: includes/class-settings.php:201
+msgid "Offer guests an optional e-mail field"
+msgstr "Misafirlere isteğe bağlı bir e-posta alanı sun"
+
+#: includes/class-settings.php:204
+msgid "Consent text"
+msgstr "Onay metni"
+
+#: includes/class-settings.php:210
+msgid "Most new reports an hour"
+msgstr "Saatte en fazla yeni bildirim"
+
+#: includes/class-settings.php:210
+msgid ""
+"For all visitors together. Above it, visitors are told that their report was"
+" not saved, and the shop gets one e-mail a day. Identical reports are "
+"counted on one row."
+msgstr ""
+"Tüm ziyaretçiler için toplam. Bu sınırın üzerinde ziyaretçilere "
+"bildirimlerinin kaydedilmediği söylenir ve mağaza günde bir e-posta alır. "
+"Aynı bildirimler tek satırda sayılır."
+
+#: includes/class-settings.php:211
+msgid "Most reports kept"
+msgstr "Tutulan en fazla bildirim"
+
+#: includes/class-settings.php:211
+msgid "When full, finished, spam and duplicate reports are removed first."
+msgstr ""
+"Dolduğunda önce çözülmüş, istenmeyen ve yinelenen bildirimler silinir."
+
+#: includes/class-settings.php:212
+msgid "Delete reports after (days)"
+msgstr "Bildirimleri şu kadar gün sonra sil"
+
+#: includes/class-settings.php:221
+msgid ""
+"IP addresses and browser names are never stored. A page served by a full-"
+"page cache is not counted again until the cache expires."
+msgstr ""
+"IP adresleri ve tarayıcı adları asla kaydedilmez. Tam sayfa önbelleğinden "
+"sunulan bir sayfa, önbellek süresi dolana kadar yeniden sayılmaz."
+
+#: includes/class-settings.php:223
+msgid "Log"
+msgstr "Günlük"
+
+#: includes/class-settings.php:223
+msgid "Count visits to addresses that are not found"
+msgstr "Bulunamayan adreslere yapılan ziyaretleri say"
+
+#: includes/class-settings.php:224
+msgid "Robots"
+msgstr "Robotlar"
+
+#: includes/class-settings.php:224
+msgid ""
+"Also count visits of search engines and other robots, in their own column"
+msgstr ""
+"Arama motorlarının ve diğer robotların ziyaretlerini de kendi sütununda say"
+
+#: includes/class-settings.php:225
+msgid "Query strings"
+msgstr "Sorgu dizeleri"
+
+#: includes/class-settings.php:225
+msgid ""
+"Keep the part after \"?\" (e-mail addresses, keys and similar values are "
+"hidden)"
+msgstr ""
+"«?» işaretinden sonraki kısmı tut (e-posta adresleri, anahtarlar ve benzeri "
+"değerler gizlenir)"
+
+#: includes/class-settings.php:228
+msgid "Never log"
+msgstr "Asla kaydetme"
+
+#: includes/class-settings.php:229
+msgid "One pattern per line; * stands for any characters."
+msgstr "Her satıra bir desen; * herhangi bir karakter anlamına gelir."
+
+#: includes/class-settings.php:234
+msgid "Most addresses kept"
+msgstr "Tutulan en fazla adres"
+
+#: includes/class-settings.php:234
+msgid "When full, the least visited and oldest addresses are removed."
+msgstr "Dolduğunda en az ziyaret edilen ve en eski adresler silinir."
+
+#: includes/class-settings.php:235
+msgid "Forget addresses not visited for (days)"
+msgstr "Şu kadar gündür ziyaret edilmeyen adresleri unut (gün)"
+
+#: includes/class-settings.php:244
+msgid ""
+"Checks the links and images of product descriptions and the files of "
+"downloadable products, a few at a time in the background."
+msgstr ""
+"Ürün açıklamalarındaki bağlantıları ve görselleri ile indirilebilir "
+"ürünlerin dosyalarını arka planda, her seferinde birkaçını denetler."
+
+#: includes/class-settings.php:246
+msgid "Other sites"
+msgstr "Diğer siteler"
+
+#: includes/class-settings.php:246
+msgid ""
+"Also send requests to addresses on other sites (your server contacts them)"
+msgstr ""
+"Diğer sitelerdeki adreslere de istek gönder (sunucunuz bunlara bağlanır)"
+
+#: includes/class-settings.php:247
+msgid "Schedule"
+msgstr "Zamanlama"
+
+#: includes/class-settings.php:247
+msgid "Run the check every week"
+msgstr "Denetimi her hafta çalıştır"
+
+#: includes/class-settings.php:248
+msgid "Uninstall"
+msgstr "Kaldırma"
+
+#: includes/class-settings.php:248
+msgid ""
+"Delete reports, logs, redirects and settings when the plugin is deleted"
+msgstr ""
+"Eklenti silindiğinde bildirimleri, günlükleri, yönlendirmeleri ve ayarları "
+"sil"
+
+#: includes/class-settings.php:268
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/class-storefront.php:141 includes/class-storefront.php:158
+#: includes/class-storefront.php:315
+msgid "Report a problem with this page"
+msgstr "Bu sayfayla ilgili sorunu bildir"
+
+#: includes/class-storefront.php:212
+msgid "Report this missing page"
+msgstr "Bu eksik sayfayı bildir"
+
+#. translators: %s: product name.
+#: includes/class-storefront.php:290
+#, php-format
+msgid "Report a download problem: %s"
+msgstr "İndirmeyle ilgili sorunu bildir: %s"
+
+#: includes/class-storefront.php:338
+msgid "Report a problem"
+msgstr "Sorun bildir"
+
+#: includes/class-storefront.php:339
+msgid "Close"
+msgstr "Kapat"
+
+#: includes/class-storefront.php:343
+msgid "What is wrong?"
+msgstr "Sorun nedir?"
+
+#: includes/class-storefront.php:351
+msgid "Describe the problem"
+msgstr "Sorunu açıklayın"
+
+#: includes/class-storefront.php:356
+msgid "Your e-mail address (optional)"
+msgstr "E-posta adresiniz (isteğe bağlı)"
+
+#: includes/class-storefront.php:369
+msgid "Send report"
+msgstr "Bildirimi gönder"
+
+#: includes/emails/class-limit-email.php:22
+msgid "Problem reports refused"
+msgstr "Reddedilen sorun bildirimleri"
+
+#: includes/emails/class-limit-email.php:23
+msgid ""
+"Sent to the shop when the hourly limit or the largest number of kept reports"
+" is reached, at most once a day."
+msgstr ""
+"Saatlik sınıra veya tutulabilecek en fazla bildirim sayısına ulaşıldığında "
+"mağazaya gönderilir; günde en fazla bir kez."
+
+#: includes/emails/class-limit-email.php:36
+msgid "[{site_title}] Problem reports are being refused"
+msgstr "[{site_title}] Sorun bildirimleri reddediliyor"
+
+#: includes/emails/class-limit-email.php:45
+msgid "Problem reports are being refused"
+msgstr "Sorun bildirimleri reddediliyor"
+
+#: includes/emails/class-limit-email.php:54
+msgid ""
+"A limit was reached, so some visitors were told that their report was not "
+"saved. This can be a wave of spam. Check the reports, mark or delete the "
+"unwanted ones, and change the limits in the settings if needed."
+msgstr ""
+"Bir sınır aşıldığı için bazı ziyaretçilere bildirimlerinin kaydedilmediği "
+"söylendi. Bu bir spam dalgası olabilir. Bildirimleri kontrol edin, "
+"istenmeyenleri işaretleyin veya silin; gerekirse ayarlardaki sınırları "
+"değiştirin."
+
+#: includes/emails/class-report-email.php:22
+msgid "New problem report"
+msgstr "Yeni sorun bildirimi"
+
+#: includes/emails/class-report-email.php:23
+msgid ""
+"Sent to the shop when a visitor reports a problem, at most 10 an hour and 50"
+" a day."
+msgstr ""
+"Bir ziyaretçi sorun bildirdiğinde mağazaya gönderilir; saatte en fazla 10, "
+"günde en fazla 50."
+
+#: includes/emails/class-report-email.php:36
+msgid "[{site_title}] A problem was reported"
+msgstr "[{site_title}] Bir sorun bildirildi"
+
+#: includes/emails/class-report-email.php:45
+msgid "A problem was reported"
+msgstr "Bir sorun bildirildi"
+
+#: includes/emails/class-report-email.php:54
+msgid "The link to the size guide opens an empty page."
+msgstr "Beden rehberine giden bağlantı boş bir sayfa açıyor."
+
+#: includes/emails/class-shop-email.php:77
+msgid "Open the reports"
+msgstr "Bildirimleri aç"
+
+#: includes/emails/class-shop-email.php:106
+msgid "Recipients"
+msgstr "Alıcılar"
+
+#. translators: %s: e-mail address.
+#: includes/emails/class-shop-email.php:109
+#, php-format
+msgid "Separate several addresses with commas. Empty: %s."
+msgstr "Birden fazla adresi virgülle ayırın. Boşsa: %s."
+
+#: includes/emails/class-summary-email.php:24
+msgid "Weekly link summary"
+msgstr "Haftalık bağlantı özeti"
+
+#: includes/emails/class-summary-email.php:25
+msgid ""
+"Open reports and the most visited missing addresses of the week. Not sent "
+"when there is nothing to report."
+msgstr ""
+"Haftanın açık bildirimleri ve en çok ziyaret edilen eksik adresler. "
+"Bildirilecek bir şey yoksa gönderilmez."
+
+#: includes/emails/class-summary-email.php:49
+msgid "[{site_title}] Broken links this week"
+msgstr "[{site_title}] Bu hafta kırık bağlantılar"
+
+#: includes/emails/class-summary-email.php:58
+msgid "Broken links this week"
+msgstr "Bu hafta kırık bağlantılar"
+
+#: includes/emails/class-summary-email.php:67
+msgid "Open reports: 2"
+msgstr "Açık bildirimler: 2"
+
+#. translators: %d: number of reports.
+#: includes/emails/class-summary-email.php:90
+#, php-format
+msgid "Open reports: %d"
+msgstr "Açık bildirimler: %d"
+
+#: includes/emails/class-summary-email.php:93
+msgid "Missing addresses visited this week, with their total visits:"
+msgstr "Bu hafta ziyaret edilen eksik adresler ve toplam ziyaret sayıları:"
+
+#: meg-broken-links.php:111
+msgid ""
+"MEG Broken Link Reports for WooCommerce needs WooCommerce to be installed "
+"and active."
+msgstr ""
+"MEG Broken Link Reports for WooCommerce için WooCommerce kurulu ve etkin "
+"olmalıdır."
